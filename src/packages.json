@@ -1621,7 +1621,7 @@
     "versions": {
       "master": "0.28.1",
       "stable": "0.27.2",
-      "unstable": "0.27.4"
+      "unstable": "0.28.1"
     }
   },
   "python313Packages.xyzservices": {
@@ -2297,7 +2297,7 @@
     "versions": {
       "master": "0.28.1",
       "stable": "0.27.2",
-      "unstable": "0.27.4"
+      "unstable": "0.28.1"
     }
   },
   "python314Packages.xyzservices": {
