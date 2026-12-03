@@ -629,9 +629,9 @@
     "homepage": "https://pgrouting.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/servers/sql/postgresql/ext/pgrouting.nix",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "versions": {
-      "master": "4.0.2",
+      "master": "4.0.3",
       "stable": "4.0.1",
       "unstable": "4.0.2"
     }
@@ -681,9 +681,9 @@
     "homepage": "https://pgrouting.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/servers/sql/postgresql/ext/pgrouting.nix",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "versions": {
-      "master": "4.0.2",
+      "master": "4.0.3",
       "stable": "4.0.1",
       "unstable": "4.0.2"
     }
@@ -733,9 +733,9 @@
     "homepage": "https://pgrouting.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/servers/sql/postgresql/ext/pgrouting.nix",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "versions": {
-      "master": "4.0.2",
+      "master": "4.0.3",
       "stable": "4.0.1",
       "unstable": "4.0.2"
     }
@@ -785,9 +785,9 @@
     "homepage": "https://pgrouting.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/servers/sql/postgresql/ext/pgrouting.nix",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "versions": {
-      "master": "4.0.2",
+      "master": "4.0.3",
       "stable": "4.0.1",
       "unstable": "4.0.2"
     }
@@ -837,9 +837,9 @@
     "homepage": "https://pgrouting.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/servers/sql/postgresql/ext/pgrouting.nix",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "versions": {
-      "master": "4.0.2",
+      "master": "4.0.3",
       "stable": "",
       "unstable": "4.0.2"
     }
@@ -889,9 +889,9 @@
     "homepage": "https://pgrouting.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/servers/sql/postgresql/ext/pgrouting.nix",
-    "version": "4.0.2",
+    "version": "4.0.3",
     "versions": {
-      "master": "4.0.2",
+      "master": "4.0.3",
       "stable": "4.0.1",
       "unstable": "4.0.2"
     }
