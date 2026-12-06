@@ -1591,9 +1591,9 @@
     "homepage": "https://github.com/StacLabs/stac-validator",
     "license": "Apache-2.0",
     "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.6.4",
+    "version": "4.9.1",
     "versions": {
-      "master": "4.6.4",
+      "master": "4.9.1",
       "stable": "",
       "unstable": "4.6.4"
     }
@@ -1604,9 +1604,9 @@
     "homepage": "https://github.com/StacLabs/stac-validator",
     "license": "Apache-2.0",
     "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.6.4",
+    "version": "4.9.1",
     "versions": {
-      "master": "4.6.4",
+      "master": "4.9.1",
       "stable": "4.1.0",
       "unstable": "4.6.4"
     }
@@ -2267,9 +2267,9 @@
     "homepage": "https://github.com/StacLabs/stac-validator",
     "license": "Apache-2.0",
     "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.6.4",
+    "version": "4.9.1",
     "versions": {
-      "master": "4.6.4",
+      "master": "4.9.1",
       "stable": "",
       "unstable": "4.6.4"
     }
@@ -2280,9 +2280,9 @@
     "homepage": "https://github.com/StacLabs/stac-validator",
     "license": "Apache-2.0",
     "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.6.4",
+    "version": "4.9.1",
     "versions": {
-      "master": "4.6.4",
+      "master": "4.9.1",
       "stable": "4.1.0",
       "unstable": "4.6.4"
     }
@@ -2410,9 +2410,9 @@
     "homepage": "https://github.com/StacLabs/stac-validator",
     "license": "Apache-2.0",
     "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.6.4",
+    "version": "4.9.1",
     "versions": {
-      "master": "4.6.4",
+      "master": "4.9.1",
       "stable": "",
       "unstable": "4.6.4"
     }
@@ -2423,9 +2423,9 @@
     "homepage": "https://github.com/StacLabs/stac-validator",
     "license": "Apache-2.0",
     "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.6.4",
+    "version": "4.9.1",
     "versions": {
-      "master": "4.6.4",
+      "master": "4.9.1",
       "stable": "4.1.0",
       "unstable": "4.6.4"
     }
