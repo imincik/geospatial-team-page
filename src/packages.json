@@ -2332,9 +2332,9 @@
     "homepage": "https://www.qgis.org",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/applications/gis/qgis/unwrapped-ltr.nix",
-    "version": "3.44.15",
+    "version": "3.44.16",
     "versions": {
-      "master": "3.44.15",
+      "master": "3.44.16",
       "stable": "3.44.12",
       "unstable": "3.44.15"
     }
@@ -2436,9 +2436,9 @@
     "homepage": "https://github.com/eclipse/sumo",
     "license": "EPL-2.0",
     "recipe": "pkgs/by-name/su/sumo/package.nix",
-    "version": "1.28.0",
+    "version": "1.29.0",
     "versions": {
-      "master": "1.28.0",
+      "master": "1.29.0",
       "stable": "1.27.1",
       "unstable": "1.28.0"
     }
@@ -2462,9 +2462,9 @@
     "homepage": "https://tile38.com/",
     "license": "MIT",
     "recipe": "pkgs/by-name/ti/tile38/package.nix",
-    "version": "1.38.0",
+    "version": "1.39.0",
     "versions": {
-      "master": "1.38.0",
+      "master": "1.39.0",
       "stable": "1.37.0",
       "unstable": "1.38.0"
     }
