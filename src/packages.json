@@ -633,7 +633,7 @@
     "versions": {
       "master": "4.0.3",
       "stable": "4.0.1",
-      "unstable": "4.0.2"
+      "unstable": "4.0.3"
     }
   },
   "postgresql15Packages.pointcloud": {
@@ -685,7 +685,7 @@
     "versions": {
       "master": "4.0.3",
       "stable": "4.0.1",
-      "unstable": "4.0.2"
+      "unstable": "4.0.3"
     }
   },
   "postgresql16Packages.pointcloud": {
@@ -737,7 +737,7 @@
     "versions": {
       "master": "4.0.3",
       "stable": "4.0.1",
-      "unstable": "4.0.2"
+      "unstable": "4.0.3"
     }
   },
   "postgresql17Packages.pointcloud": {
@@ -789,7 +789,7 @@
     "versions": {
       "master": "4.0.3",
       "stable": "4.0.1",
-      "unstable": "4.0.2"
+      "unstable": "4.0.3"
     }
   },
   "postgresql18Packages.pointcloud": {
@@ -841,7 +841,7 @@
     "versions": {
       "master": "4.0.3",
       "stable": "",
-      "unstable": "4.0.2"
+      "unstable": "4.0.3"
     }
   },
   "postgresql19Packages.pointcloud": {
@@ -893,7 +893,7 @@
     "versions": {
       "master": "4.0.3",
       "stable": "4.0.1",
-      "unstable": "4.0.2"
+      "unstable": "4.0.3"
     }
   },
   "postgresqlPackages.pointcloud": {
