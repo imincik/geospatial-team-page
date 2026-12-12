@@ -1595,7 +1595,7 @@
     "versions": {
       "master": "4.9.1",
       "stable": "",
-      "unstable": "4.6.4"
+      "unstable": "4.9.1"
     }
   },
   "python313Packages.stac-validator": {
@@ -1608,7 +1608,7 @@
     "versions": {
       "master": "4.9.1",
       "stable": "4.1.0",
-      "unstable": "4.6.4"
+      "unstable": "4.9.1"
     }
   },
   "python313Packages.streamlit-folium": {
@@ -2271,7 +2271,7 @@
     "versions": {
       "master": "4.9.1",
       "stable": "",
-      "unstable": "4.6.4"
+      "unstable": "4.9.1"
     }
   },
   "python314Packages.stac-validator": {
@@ -2284,7 +2284,7 @@
     "versions": {
       "master": "4.9.1",
       "stable": "4.1.0",
-      "unstable": "4.6.4"
+      "unstable": "4.9.1"
     }
   },
   "python314Packages.streamlit-folium": {
@@ -2336,7 +2336,7 @@
     "versions": {
       "master": "3.44.16",
       "stable": "3.44.12",
-      "unstable": "3.44.15"
+      "unstable": "3.44.16"
     }
   },
   "saga": {
@@ -2414,7 +2414,7 @@
     "versions": {
       "master": "4.9.1",
       "stable": "",
-      "unstable": "4.6.4"
+      "unstable": "4.9.1"
     }
   },
   "stac-validator": {
@@ -2427,7 +2427,7 @@
     "versions": {
       "master": "4.9.1",
       "stable": "4.1.0",
-      "unstable": "4.6.4"
+      "unstable": "4.9.1"
     }
   },
   "sumo": {
@@ -2440,7 +2440,7 @@
     "versions": {
       "master": "1.29.0",
       "stable": "1.27.1",
-      "unstable": "1.28.0"
+      "unstable": "1.29.0"
     }
   },
   "tegola": {
@@ -2466,7 +2466,7 @@
     "versions": {
       "master": "1.39.0",
       "stable": "1.37.0",
-      "unstable": "1.38.0"
+      "unstable": "1.39.0"
     }
   },
   "tilemaker": {
