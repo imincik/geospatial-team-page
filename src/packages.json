@@ -96,9 +96,9 @@
     "homepage": "https://www.gdal.org/",
     "license": "MIT",
     "recipe": "pkgs/by-name/gd/gdal/package.nix",
-    "version": "3.13.3",
+    "version": "3.13.4",
     "versions": {
-      "master": "3.13.3",
+      "master": "3.13.4",
       "stable": "3.12.4",
       "unstable": "3.13.3"
     }
@@ -109,9 +109,9 @@
     "homepage": "https://www.gdal.org/",
     "license": "MIT",
     "recipe": "pkgs/by-name/gd/gdal/package.nix",
-    "version": "3.13.3",
+    "version": "3.13.4",
     "versions": {
-      "master": "3.13.3",
+      "master": "3.13.4",
       "stable": "3.12.4",
       "unstable": "3.13.3"
     }
@@ -1084,9 +1084,9 @@
     "homepage": "https://www.gdal.org/",
     "license": "MIT",
     "recipe": "pkgs/by-name/gd/gdal/package.nix",
-    "version": "3.13.3",
+    "version": "3.13.4",
     "versions": {
-      "master": "3.13.3",
+      "master": "3.13.4",
       "stable": "3.12.4",
       "unstable": "3.13.3"
     }
@@ -1760,9 +1760,9 @@
     "homepage": "https://www.gdal.org/",
     "license": "MIT",
     "recipe": "pkgs/by-name/gd/gdal/package.nix",
-    "version": "3.13.3",
+    "version": "3.13.4",
     "versions": {
-      "master": "3.13.3",
+      "master": "3.13.4",
       "stable": "3.12.4",
       "unstable": "3.13.3"
     }
