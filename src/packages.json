@@ -100,7 +100,7 @@
     "versions": {
       "master": "3.13.4",
       "stable": "3.12.4",
-      "unstable": "3.13.3"
+      "unstable": "3.13.4"
     }
   },
   "gdalMinimal": {
@@ -113,7 +113,7 @@
     "versions": {
       "master": "3.13.4",
       "stable": "3.12.4",
-      "unstable": "3.13.3"
+      "unstable": "3.13.4"
     }
   },
   "geographiclib": {
@@ -1088,7 +1088,7 @@
     "versions": {
       "master": "3.13.4",
       "stable": "3.12.4",
-      "unstable": "3.13.3"
+      "unstable": "3.13.4"
     }
   },
   "python313Packages.geoarrow-c": {
@@ -1764,7 +1764,7 @@
     "versions": {
       "master": "3.13.4",
       "stable": "3.12.4",
-      "unstable": "3.13.3"
+      "unstable": "3.13.4"
     }
   },
   "python314Packages.geoarrow-c": {
