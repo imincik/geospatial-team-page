@@ -174,9 +174,9 @@
     "homepage": "https://grass.osgeo.org/",
     "license": "GPL-2.0-or-later",
     "recipe": "pkgs/by-name/gr/grass/package.nix",
-    "version": "8.5.0",
+    "version": "8.6.0",
     "versions": {
-      "master": "8.5.0",
+      "master": "8.6.0",
       "stable": "8.5.0",
       "unstable": "8.5.0"
     }
@@ -2349,7 +2349,7 @@
     "versions": {
       "master": "9.14.4",
       "stable": "9.12.3",
-      "unstable": "9.14.3"
+      "unstable": "9.14.4"
     }
   },
   "sfcgal": {
