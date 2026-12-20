@@ -928,9 +928,9 @@
     "homepage": "https://proj.org/",
     "license": "MIT",
     "recipe": "pkgs/by-name/pr/proj/package.nix",
-    "version": "9.9.0",
+    "version": "9.9.1",
     "versions": {
-      "master": "9.9.0",
+      "master": "9.9.1",
       "stable": "9.8.1",
       "unstable": "9.9.0"
     }
