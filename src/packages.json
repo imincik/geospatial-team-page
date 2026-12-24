@@ -961,682 +961,6 @@
       "unstable": "12.1.1"
     }
   },
-  "python313Packages.async-geotiff": {
-    "broken": false,
-    "description": "Fast, async GeoTIFF and COG reader for Python",
-    "homepage": "https://developmentseed.org/async-geotiff/latest/",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/async-geotiff/default.nix",
-    "version": "0.5.1",
-    "versions": {
-      "master": "0.5.1",
-      "stable": "0.4.0",
-      "unstable": "0.5.1"
-    }
-  },
-  "python313Packages.async-tiff": {
-    "broken": false,
-    "description": "Async TIFF reader for Python",
-    "homepage": "http://developmentseed.org/async-tiff/",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/async-tiff/default.nix",
-    "version": "0.7.2",
-    "versions": {
-      "master": "0.7.2",
-      "stable": "0.7.1",
-      "unstable": "0.7.2"
-    }
-  },
-  "python313Packages.basemap": {
-    "broken": false,
-    "description": "Plot data on map projections with matplotlib",
-    "homepage": "https://matplotlib.org/basemap/",
-    "license": "MIT, LGPL-2.1",
-    "recipe": "pkgs/development/python-modules/basemap/default.nix",
-    "version": "2.0.0",
-    "versions": {
-      "master": "2.0.0",
-      "stable": "2.0.0",
-      "unstable": "2.0.0"
-    }
-  },
-  "python313Packages.basemap-data": {
-    "broken": false,
-    "description": "Data assets for matplotlib basemap",
-    "homepage": "https://matplotlib.org/basemap/",
-    "license": "MIT, LGPL-3.0-or-later",
-    "recipe": "pkgs/development/python-modules/basemap-data/default.nix",
-    "version": "2.0.0",
-    "versions": {
-      "master": "2.0.0",
-      "stable": "2.0.0",
-      "unstable": "2.0.0"
-    }
-  },
-  "python313Packages.basemap-data-hires": {
-    "broken": false,
-    "description": "High-resolution data assets for matplotlib basemap",
-    "homepage": "https://matplotlib.org/basemap/",
-    "license": "LGPL-3.0-or-later",
-    "recipe": "pkgs/development/python-modules/basemap-data-hires/default.nix",
-    "version": "2.0.0",
-    "versions": {
-      "master": "2.0.0",
-      "stable": "2.0.0",
-      "unstable": "2.0.0"
-    }
-  },
-  "python313Packages.cartopy": {
-    "broken": false,
-    "description": "Process geospatial data to create maps and perform analyses",
-    "homepage": "https://scitools.org.uk/cartopy/docs/latest/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/cartopy/default.nix",
-    "version": "0.26.0",
-    "versions": {
-      "master": "0.26.0",
-      "stable": "0.25.0",
-      "unstable": "0.26.0"
-    }
-  },
-  "python313Packages.color-operations": {
-    "broken": false,
-    "description": "Apply basic color-oriented image operations. Fork of rio-color",
-    "homepage": "https://github.com/vincentsarago/color-operations",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/color-operations/default.nix",
-    "version": "0.3.0",
-    "versions": {
-      "master": "0.3.0",
-      "stable": "0.2.0",
-      "unstable": "0.3.0"
-    }
-  },
-  "python313Packages.fiona": {
-    "broken": false,
-    "description": "OGR's neat, nimble, no-nonsense API for Python",
-    "homepage": "https://fiona.readthedocs.io/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/fiona/default.nix",
-    "version": "1.10.1",
-    "versions": {
-      "master": "1.10.1",
-      "stable": "1.10.1",
-      "unstable": "1.10.1"
-    }
-  },
-  "python313Packages.folium": {
-    "broken": false,
-    "description": "Make beautiful maps with Leaflet.js & Python",
-    "homepage": "https://github.com/python-visualization/folium",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/folium/default.nix",
-    "version": "0.20.0",
-    "versions": {
-      "master": "0.20.0",
-      "stable": "0.20.0",
-      "unstable": "0.20.0"
-    }
-  },
-  "python313Packages.gdal": {
-    "broken": false,
-    "description": "Translator library for raster geospatial data formats",
-    "homepage": "https://www.gdal.org/",
-    "license": "MIT",
-    "recipe": "pkgs/by-name/gd/gdal/package.nix",
-    "version": "3.13.4",
-    "versions": {
-      "master": "3.13.4",
-      "stable": "3.12.4",
-      "unstable": "3.13.4"
-    }
-  },
-  "python313Packages.geoarrow-c": {
-    "broken": false,
-    "description": "Experimental C and C++ implementation of the GeoArrow specification",
-    "homepage": "https://github.com/geoarrow/geoarrow-c",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/geoarrow-c/default.nix",
-    "version": "0.3.1",
-    "versions": {
-      "master": "0.3.1",
-      "stable": "0.3.1",
-      "unstable": "0.3.1"
-    }
-  },
-  "python313Packages.geoarrow-pandas": {
-    "broken": false,
-    "description": "Python implementation of the GeoArrow specification",
-    "homepage": "https://github.com/geoarrow/geoarrow-python",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/geoarrow-pandas/default.nix",
-    "version": "0.3.0",
-    "versions": {
-      "master": "0.3.0",
-      "stable": "0.3.0",
-      "unstable": "0.3.0"
-    }
-  },
-  "python313Packages.geoarrow-pyarrow": {
-    "broken": false,
-    "description": "PyArrow implementation of geospatial data types",
-    "homepage": "https://github.com/geoarrow/geoarrow-python",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/geoarrow-pyarrow/default.nix",
-    "version": "0.3.0",
-    "versions": {
-      "master": "0.3.0",
-      "stable": "0.3.0",
-      "unstable": "0.3.0"
-    }
-  },
-  "python313Packages.geodatasets": {
-    "broken": false,
-    "description": "Spatial data examples",
-    "homepage": "https://geodatasets.readthedocs.io/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/geodatasets/default.nix",
-    "version": "2026.11.0",
-    "versions": {
-      "master": "2026.11.0",
-      "stable": "2026.5.1",
-      "unstable": "2026.11.0"
-    }
-  },
-  "python313Packages.geojson": {
-    "broken": false,
-    "description": "Python bindings and utilities for GeoJSON",
-    "homepage": "https://github.com/jazzband/geojson",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/geojson/default.nix",
-    "version": "3.3.0",
-    "versions": {
-      "master": "3.3.0",
-      "stable": "3.2.0",
-      "unstable": "3.3.0"
-    }
-  },
-  "python313Packages.geojson-pydantic": {
-    "broken": false,
-    "description": "Suite of Pydantic models matching the GeoJSON specification RFC 7946",
-    "homepage": "https://github.com/developmentseed/geojson-pydantic",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/geojson-pydantic/default.nix",
-    "version": "2.2.0",
-    "versions": {
-      "master": "2.2.0",
-      "stable": "",
-      "unstable": "2.2.0"
-    }
-  },
-  "python313Packages.geopandas": {
-    "broken": false,
-    "description": "Python geospatial data analysis framework",
-    "homepage": "https://geopandas.org",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/geopandas/default.nix",
-    "version": "1.2.0",
-    "versions": {
-      "master": "1.2.0",
-      "stable": "1.1.3",
-      "unstable": "1.2.0"
-    }
-  },
-  "python313Packages.ifcopenshell": {
-    "broken": false,
-    "description": "Open source IFC library and geometry engine",
-    "homepage": "https://ifcopenshell.org/",
-    "license": "LGPL-3.0",
-    "recipe": "pkgs/development/python-modules/ifcopenshell/default.nix",
-    "version": "0.9.0post1",
-    "versions": {
-      "master": "0.9.0post1",
-      "stable": "0.8.0",
-      "unstable": "0.9.0post1"
-    }
-  },
-  "python313Packages.inequality": {
-    "broken": false,
-    "description": "Spatial inequality analysis",
-    "homepage": "https://github.com/pysal/inequality",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/inequality/default.nix",
-    "version": "1.1.2",
-    "versions": {
-      "master": "1.1.2",
-      "stable": "1.1.2",
-      "unstable": "1.1.2"
-    }
-  },
-  "python313Packages.laspy": {
-    "broken": false,
-    "description": "Interface for reading/modifying/creating .LAS LIDAR files",
-    "homepage": "https://github.com/laspy/laspy",
-    "license": "BSD-2-Clause",
-    "recipe": "pkgs/development/python-modules/laspy/default.nix",
-    "version": "2.7.0",
-    "versions": {
-      "master": "2.7.0",
-      "stable": "2.7.0",
-      "unstable": "2.7.0"
-    }
-  },
-  "python313Packages.lazrs": {
-    "broken": false,
-    "description": "Python bindings for laz-rs",
-    "homepage": "https://github.com/laz-rs/laz-rs-python",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/lazrs/default.nix",
-    "version": "0.9.0",
-    "versions": {
-      "master": "0.9.0",
-      "stable": "0.8.1",
-      "unstable": "0.9.0"
-    }
-  },
-  "python313Packages.libpysal": {
-    "broken": false,
-    "description": "Library of spatial analysis functions",
-    "homepage": "https://pysal.org/libpysal/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/libpysal/default.nix",
-    "version": "4.15.1",
-    "versions": {
-      "master": "4.15.1",
-      "stable": "4.14.1",
-      "unstable": "4.15.1"
-    }
-  },
-  "python313Packages.mapclassify": {
-    "broken": false,
-    "description": "Classification Schemes for Choropleth Maps",
-    "homepage": "https://pysal.org/mapclassify/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/mapclassify/default.nix",
-    "version": "2.10.0-unstable-2026-07-20",
-    "versions": {
-      "master": "2.10.0-unstable-2026-07-20",
-      "stable": "2.10.0-unstable-2026-07-20",
-      "unstable": "2.10.0-unstable-2026-07-20"
-    }
-  },
-  "python313Packages.momepy": {
-    "broken": false,
-    "description": "Urban Morphology Measuring Toolkit",
-    "homepage": "https://github.com/pysal/momepy",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/momepy/default.nix",
-    "version": "0.11.0",
-    "versions": {
-      "master": "0.11.0",
-      "stable": "0.11.0",
-      "unstable": "0.11.0"
-    }
-  },
-  "python313Packages.morecantile": {
-    "broken": false,
-    "description": "Construct and use map tile grids in different projection",
-    "homepage": "https://developmentseed.org/morecantile",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/morecantile/default.nix",
-    "version": "7.1.0",
-    "versions": {
-      "master": "7.1.0",
-      "stable": "7.0.3",
-      "unstable": "7.1.0"
-    }
-  },
-  "python313Packages.nominatim": {
-    "broken": false,
-    "description": "Search engine for OpenStreetMap data (API module)",
-    "homepage": "https://nominatim.org/",
-    "license": "GPL-2.0-or-later",
-    "recipe": "pkgs/by-name/no/nominatim/nominatim-api.nix",
-    "version": "5.3.3",
-    "versions": {
-      "master": "5.3.3",
-      "stable": "",
-      "unstable": "5.3.3"
-    }
-  },
-  "python313Packages.nominatim-api": {
-    "broken": false,
-    "description": "Search engine for OpenStreetMap data (API module)",
-    "homepage": "https://nominatim.org/",
-    "license": "GPL-2.0-or-later",
-    "recipe": "pkgs/by-name/no/nominatim/nominatim-api.nix",
-    "version": "5.3.3",
-    "versions": {
-      "master": "5.3.3",
-      "stable": "5.3.2",
-      "unstable": "5.3.3"
-    }
-  },
-  "python313Packages.opensfm": {
-    "broken": false,
-    "description": "Open source Structure-from-Motion pipeline from Mapillary",
-    "homepage": "https://opensfm.org/",
-    "license": "BSD-2-Clause",
-    "recipe": "pkgs/development/python-modules/opensfm/default.nix",
-    "version": "0.5.1-unstable-2026-08-17",
-    "versions": {
-      "master": "0.5.1-unstable-2026-08-17",
-      "stable": "0.5.1-unstable-2026-05-04",
-      "unstable": "0.5.1-unstable-2026-08-17"
-    }
-  },
-  "python313Packages.osmnx": {
-    "broken": false,
-    "description": "Package to easily download, construct, project, visualize, and analyze complex street networks from OpenStreetMap with NetworkX",
-    "homepage": "https://github.com/gboeing/osmnx",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/osmnx/default.nix",
-    "version": "2.1.1",
-    "versions": {
-      "master": "2.1.1",
-      "stable": "2.1.1",
-      "unstable": "2.1.1"
-    }
-  },
-  "python313Packages.osmpythontools": {
-    "broken": false,
-    "description": "Library to access OpenStreetMap-related services",
-    "homepage": "https://github.com/mocnik-science/osm-python-tools",
-    "license": "GPL-3.0-only",
-    "recipe": "pkgs/development/python-modules/osmpythontools/default.nix",
-    "version": "0.3.6",
-    "versions": {
-      "master": "0.3.6",
-      "stable": "0.3.6",
-      "unstable": "0.3.6"
-    }
-  },
-  "python313Packages.owslib": {
-    "broken": false,
-    "description": "Client for Open Geospatial Consortium web service interface standards",
-    "homepage": "https://www.osgeo.org/projects/owslib/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/owslib/default.nix",
-    "version": "0.36.0",
-    "versions": {
-      "master": "0.36.0",
-      "stable": "0.35.0",
-      "unstable": "0.36.0"
-    }
-  },
-  "python313Packages.pentapy": {
-    "broken": false,
-    "description": "A Python toolbox for pentadiagonal linear systems",
-    "homepage": "https://github.com/GeoStat-Framework/pentapy",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/pentapy/default.nix",
-    "version": "1.4.1",
-    "versions": {
-      "master": "1.4.1",
-      "stable": "1.4.1",
-      "unstable": "1.4.1"
-    }
-  },
-  "python313Packages.pixelmatch": {
-    "broken": false,
-    "description": "A pixel-level image comparison library",
-    "homepage": "https://github.com/whtsky/pixelmatch-py",
-    "license": "ISC",
-    "recipe": "pkgs/development/python-modules/pixelmatch/default.nix",
-    "version": "0.4.0",
-    "versions": {
-      "master": "0.4.0",
-      "stable": "0.4.0",
-      "unstable": "0.4.0"
-    }
-  },
-  "python313Packages.py3dtiles": {
-    "broken": false,
-    "description": "Python module to manage 3DTiles format",
-    "homepage": "https://py3dtiles.org",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/py3dtiles/default.nix",
-    "version": "12.1.1",
-    "versions": {
-      "master": "12.1.1",
-      "stable": "12.1.1",
-      "unstable": "12.1.1"
-    }
-  },
-  "python313Packages.pygmt": {
-    "broken": false,
-    "description": "Python interface for the Generic Mapping Tools",
-    "homepage": "https://github.com/GenericMappingTools/pygmt",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/pygmt/default.nix",
-    "version": "0.19.0",
-    "versions": {
-      "master": "0.19.0",
-      "stable": "0.18.0",
-      "unstable": "0.19.0"
-    }
-  },
-  "python313Packages.pykrige": {
-    "broken": false,
-    "description": "Kriging Toolkit for Python",
-    "homepage": "https://github.com/GeoStat-Framework/PyKrige",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/pykrige/default.nix",
-    "version": "1.7.3",
-    "versions": {
-      "master": "1.7.3",
-      "stable": "1.7.3",
-      "unstable": "1.7.3"
-    }
-  },
-  "python313Packages.pyogrio": {
-    "broken": false,
-    "description": "Vectorized spatial vector file format I/O using GDAL/OGR",
-    "homepage": "https://pyogrio.readthedocs.io/",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/pyogrio/default.nix",
-    "version": "0.13.0",
-    "versions": {
-      "master": "0.13.0",
-      "stable": "0.12.1",
-      "unstable": "0.13.0"
-    }
-  },
-  "python313Packages.pyotb": {
-    "broken": false,
-    "description": "Python extension of Orfeo Toolbox",
-    "homepage": "https://github.com/orfeotoolbox/pyotb",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/pyotb/default.nix",
-    "version": "2.2.1",
-    "versions": {
-      "master": "2.2.1",
-      "stable": "2.1.0",
-      "unstable": "2.2.1"
-    }
-  },
-  "python313Packages.pyproj": {
-    "broken": false,
-    "description": "Python interface to PROJ library",
-    "homepage": "https://github.com/pyproj4/pyproj",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/pyproj/default.nix",
-    "version": "3.8.0",
-    "versions": {
-      "master": "3.8.0",
-      "stable": "3.7.2",
-      "unstable": "3.8.0"
-    }
-  },
-  "python313Packages.pysfcgal": {
-    "broken": false,
-    "description": "Python wrapper for SFCGAL",
-    "homepage": "https://gitlab.com/sfcgal/pysfcgal",
-    "license": "GPL-3.0-or-later",
-    "recipe": "pkgs/development/python-modules/pysfcgal/default.nix",
-    "version": "2.3.0",
-    "versions": {
-      "master": "2.3.0",
-      "stable": "2.2.0",
-      "unstable": "2.3.0"
-    }
-  },
-  "python313Packages.pystac": {
-    "broken": false,
-    "description": "Python library for working with any SpatioTemporal Asset Catalog (STAC)",
-    "homepage": "https://github.com/stac-utils/pystac",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/pystac/default.nix",
-    "version": "1.14.3",
-    "versions": {
-      "master": "1.14.3",
-      "stable": "1.14.3",
-      "unstable": "1.14.3"
-    }
-  },
-  "python313Packages.pystac-client": {
-    "broken": false,
-    "description": "Python client for working with STAC Catalogs and APIs",
-    "homepage": "https://github.com/stac-utils/pystac-client",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/pystac-client/default.nix",
-    "version": "0.9.0",
-    "versions": {
-      "master": "0.9.0",
-      "stable": "0.9.0",
-      "unstable": "0.9.0"
-    }
-  },
-  "python313Packages.python-mapnik": {
-    "broken": false,
-    "description": "Python bindings for Mapnik",
-    "homepage": "https://mapnik.org",
-    "license": "LGPL-2.1-or-later",
-    "recipe": "pkgs/development/python-modules/python-mapnik/default.nix",
-    "version": "4.1.3.unstable-2025-09-25",
-    "versions": {
-      "master": "4.1.3.unstable-2025-09-25",
-      "stable": "4.1.3.unstable-2025-09-25",
-      "unstable": "4.1.3.unstable-2025-09-25"
-    }
-  },
-  "python313Packages.rasterio": {
-    "broken": false,
-    "description": "Python package to read and write geospatial raster data",
-    "homepage": "https://rasterio.readthedocs.io/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/rasterio/default.nix",
-    "version": "1.5.1",
-    "versions": {
-      "master": "1.5.1",
-      "stable": "1.5.0",
-      "unstable": "1.5.1"
-    }
-  },
-  "python313Packages.rio-tiler": {
-    "broken": false,
-    "description": "User friendly Rasterio plugin to read raster datasets",
-    "homepage": "https://cogeotiff.github.io/rio-tiler/",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/rio-tiler/default.nix",
-    "version": "9.4.7",
-    "versions": {
-      "master": "9.4.7",
-      "stable": "9.0.6",
-      "unstable": "9.4.7"
-    }
-  },
-  "python313Packages.rioxarray": {
-    "broken": false,
-    "description": "Geospatial xarray extension powered by rasterio",
-    "homepage": "https://corteva.github.io/rioxarray/",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/rioxarray/default.nix",
-    "version": "0.23.0",
-    "versions": {
-      "master": "0.23.0",
-      "stable": "0.22.0",
-      "unstable": "0.23.0"
-    }
-  },
-  "python313Packages.rtree": {
-    "broken": false,
-    "description": "R-Tree spatial index for Python GIS",
-    "homepage": "https://github.com/Toblerity/rtree",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/rtree/default.nix",
-    "version": "1.4.1",
-    "versions": {
-      "master": "1.4.1",
-      "stable": "1.4.1",
-      "unstable": "1.4.1"
-    }
-  },
-  "python313Packages.shapely": {
-    "broken": false,
-    "description": "Manipulation and analysis of geometric objects",
-    "homepage": "https://github.com/shapely/shapely",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/shapely/default.nix",
-    "version": "2.2.0",
-    "versions": {
-      "master": "2.2.0",
-      "stable": "2.1.2",
-      "unstable": "2.2.0"
-    }
-  },
-  "python313Packages.stac-valid": {
-    "broken": false,
-    "description": "Validator for the SpatioTemporal Asset Catalog (STAC) specification",
-    "homepage": "https://github.com/StacLabs/stac-validator",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.9.1",
-    "versions": {
-      "master": "4.9.1",
-      "stable": "",
-      "unstable": "4.9.1"
-    }
-  },
-  "python313Packages.stac-validator": {
-    "broken": false,
-    "description": "Validator for the SpatioTemporal Asset Catalog (STAC) specification",
-    "homepage": "https://github.com/StacLabs/stac-validator",
-    "license": "Apache-2.0",
-    "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
-    "version": "4.9.1",
-    "versions": {
-      "master": "4.9.1",
-      "stable": "4.1.0",
-      "unstable": "4.9.1"
-    }
-  },
-  "python313Packages.streamlit-folium": {
-    "broken": false,
-    "description": "Streamlit Component for rendering Folium maps",
-    "homepage": "https://github.com/randyzwitch/streamlit-folium",
-    "license": "MIT",
-    "recipe": "pkgs/development/python-modules/streamlit-folium/default.nix",
-    "version": "0.28.1",
-    "versions": {
-      "master": "0.28.1",
-      "stable": "0.27.2",
-      "unstable": "0.28.1"
-    }
-  },
-  "python313Packages.xyzservices": {
-    "broken": false,
-    "description": "Source of XYZ tiles providers",
-    "homepage": "https://github.com/geopandas/xyzservices",
-    "license": "BSD-3-Clause",
-    "recipe": "pkgs/development/python-modules/xyzservices/default.nix",
-    "version": "2026.3.0",
-    "versions": {
-      "master": "2026.3.0",
-      "stable": "2026.3.0",
-      "unstable": "2026.3.0"
-    }
-  },
   "python314Packages.async-geotiff": {
     "broken": false,
     "description": "Fast, async GeoTIFF and COG reader for Python",
@@ -2301,6 +1625,682 @@
     }
   },
   "python314Packages.xyzservices": {
+    "broken": false,
+    "description": "Source of XYZ tiles providers",
+    "homepage": "https://github.com/geopandas/xyzservices",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/xyzservices/default.nix",
+    "version": "2026.3.0",
+    "versions": {
+      "master": "2026.3.0",
+      "stable": "2026.3.0",
+      "unstable": "2026.3.0"
+    }
+  },
+  "python315Packages.async-geotiff": {
+    "broken": false,
+    "description": "Fast, async GeoTIFF and COG reader for Python",
+    "homepage": "https://developmentseed.org/async-geotiff/latest/",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/async-geotiff/default.nix",
+    "version": "0.5.1",
+    "versions": {
+      "master": "0.5.1",
+      "stable": "0.4.0",
+      "unstable": "0.5.1"
+    }
+  },
+  "python315Packages.async-tiff": {
+    "broken": false,
+    "description": "Async TIFF reader for Python",
+    "homepage": "http://developmentseed.org/async-tiff/",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/async-tiff/default.nix",
+    "version": "0.7.2",
+    "versions": {
+      "master": "0.7.2",
+      "stable": "0.7.1",
+      "unstable": "0.7.2"
+    }
+  },
+  "python315Packages.basemap": {
+    "broken": false,
+    "description": "Plot data on map projections with matplotlib",
+    "homepage": "https://matplotlib.org/basemap/",
+    "license": "MIT, LGPL-2.1",
+    "recipe": "pkgs/development/python-modules/basemap/default.nix",
+    "version": "2.0.0",
+    "versions": {
+      "master": "2.0.0",
+      "stable": "2.0.0",
+      "unstable": "2.0.0"
+    }
+  },
+  "python315Packages.basemap-data": {
+    "broken": false,
+    "description": "Data assets for matplotlib basemap",
+    "homepage": "https://matplotlib.org/basemap/",
+    "license": "MIT, LGPL-3.0-or-later",
+    "recipe": "pkgs/development/python-modules/basemap-data/default.nix",
+    "version": "2.0.0",
+    "versions": {
+      "master": "2.0.0",
+      "stable": "2.0.0",
+      "unstable": "2.0.0"
+    }
+  },
+  "python315Packages.basemap-data-hires": {
+    "broken": false,
+    "description": "High-resolution data assets for matplotlib basemap",
+    "homepage": "https://matplotlib.org/basemap/",
+    "license": "LGPL-3.0-or-later",
+    "recipe": "pkgs/development/python-modules/basemap-data-hires/default.nix",
+    "version": "2.0.0",
+    "versions": {
+      "master": "2.0.0",
+      "stable": "2.0.0",
+      "unstable": "2.0.0"
+    }
+  },
+  "python315Packages.cartopy": {
+    "broken": false,
+    "description": "Process geospatial data to create maps and perform analyses",
+    "homepage": "https://scitools.org.uk/cartopy/docs/latest/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/cartopy/default.nix",
+    "version": "0.26.0",
+    "versions": {
+      "master": "0.26.0",
+      "stable": "0.25.0",
+      "unstable": "0.26.0"
+    }
+  },
+  "python315Packages.color-operations": {
+    "broken": false,
+    "description": "Apply basic color-oriented image operations. Fork of rio-color",
+    "homepage": "https://github.com/vincentsarago/color-operations",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/color-operations/default.nix",
+    "version": "0.3.0",
+    "versions": {
+      "master": "0.3.0",
+      "stable": "0.2.0",
+      "unstable": "0.3.0"
+    }
+  },
+  "python315Packages.fiona": {
+    "broken": false,
+    "description": "OGR's neat, nimble, no-nonsense API for Python",
+    "homepage": "https://fiona.readthedocs.io/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/fiona/default.nix",
+    "version": "1.10.1",
+    "versions": {
+      "master": "1.10.1",
+      "stable": "1.10.1",
+      "unstable": "1.10.1"
+    }
+  },
+  "python315Packages.folium": {
+    "broken": false,
+    "description": "Make beautiful maps with Leaflet.js & Python",
+    "homepage": "https://github.com/python-visualization/folium",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/folium/default.nix",
+    "version": "0.20.0",
+    "versions": {
+      "master": "0.20.0",
+      "stable": "0.20.0",
+      "unstable": "0.20.0"
+    }
+  },
+  "python315Packages.gdal": {
+    "broken": false,
+    "description": "Translator library for raster geospatial data formats",
+    "homepage": "https://www.gdal.org/",
+    "license": "MIT",
+    "recipe": "pkgs/by-name/gd/gdal/package.nix",
+    "version": "3.13.4",
+    "versions": {
+      "master": "3.13.4",
+      "stable": "3.12.4",
+      "unstable": "3.13.4"
+    }
+  },
+  "python315Packages.geoarrow-c": {
+    "broken": false,
+    "description": "Experimental C and C++ implementation of the GeoArrow specification",
+    "homepage": "https://github.com/geoarrow/geoarrow-c",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/geoarrow-c/default.nix",
+    "version": "0.3.1",
+    "versions": {
+      "master": "0.3.1",
+      "stable": "0.3.1",
+      "unstable": "0.3.1"
+    }
+  },
+  "python315Packages.geoarrow-pandas": {
+    "broken": false,
+    "description": "Python implementation of the GeoArrow specification",
+    "homepage": "https://github.com/geoarrow/geoarrow-python",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/geoarrow-pandas/default.nix",
+    "version": "0.3.0",
+    "versions": {
+      "master": "0.3.0",
+      "stable": "0.3.0",
+      "unstable": "0.3.0"
+    }
+  },
+  "python315Packages.geoarrow-pyarrow": {
+    "broken": false,
+    "description": "PyArrow implementation of geospatial data types",
+    "homepage": "https://github.com/geoarrow/geoarrow-python",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/geoarrow-pyarrow/default.nix",
+    "version": "0.3.0",
+    "versions": {
+      "master": "0.3.0",
+      "stable": "0.3.0",
+      "unstable": "0.3.0"
+    }
+  },
+  "python315Packages.geodatasets": {
+    "broken": false,
+    "description": "Spatial data examples",
+    "homepage": "https://geodatasets.readthedocs.io/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/geodatasets/default.nix",
+    "version": "2026.11.0",
+    "versions": {
+      "master": "2026.11.0",
+      "stable": "2026.5.1",
+      "unstable": "2026.11.0"
+    }
+  },
+  "python315Packages.geojson": {
+    "broken": true,
+    "description": "Python bindings and utilities for GeoJSON",
+    "homepage": "https://github.com/jazzband/geojson",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/geojson/default.nix",
+    "version": "3.3.0",
+    "versions": {
+      "master": "3.3.0",
+      "stable": "3.2.0",
+      "unstable": "3.3.0"
+    }
+  },
+  "python315Packages.geojson-pydantic": {
+    "broken": false,
+    "description": "Suite of Pydantic models matching the GeoJSON specification RFC 7946",
+    "homepage": "https://github.com/developmentseed/geojson-pydantic",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/geojson-pydantic/default.nix",
+    "version": "2.2.0",
+    "versions": {
+      "master": "2.2.0",
+      "stable": "",
+      "unstable": "2.2.0"
+    }
+  },
+  "python315Packages.geopandas": {
+    "broken": false,
+    "description": "Python geospatial data analysis framework",
+    "homepage": "https://geopandas.org",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/geopandas/default.nix",
+    "version": "1.2.0",
+    "versions": {
+      "master": "1.2.0",
+      "stable": "1.1.3",
+      "unstable": "1.2.0"
+    }
+  },
+  "python315Packages.ifcopenshell": {
+    "broken": false,
+    "description": "Open source IFC library and geometry engine",
+    "homepage": "https://ifcopenshell.org/",
+    "license": "LGPL-3.0",
+    "recipe": "pkgs/development/python-modules/ifcopenshell/default.nix",
+    "version": "0.9.0post1",
+    "versions": {
+      "master": "0.9.0post1",
+      "stable": "0.8.0",
+      "unstable": "0.9.0post1"
+    }
+  },
+  "python315Packages.inequality": {
+    "broken": false,
+    "description": "Spatial inequality analysis",
+    "homepage": "https://github.com/pysal/inequality",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/inequality/default.nix",
+    "version": "1.1.2",
+    "versions": {
+      "master": "1.1.2",
+      "stable": "1.1.2",
+      "unstable": "1.1.2"
+    }
+  },
+  "python315Packages.laspy": {
+    "broken": false,
+    "description": "Interface for reading/modifying/creating .LAS LIDAR files",
+    "homepage": "https://github.com/laspy/laspy",
+    "license": "BSD-2-Clause",
+    "recipe": "pkgs/development/python-modules/laspy/default.nix",
+    "version": "2.7.0",
+    "versions": {
+      "master": "2.7.0",
+      "stable": "2.7.0",
+      "unstable": "2.7.0"
+    }
+  },
+  "python315Packages.lazrs": {
+    "broken": false,
+    "description": "Python bindings for laz-rs",
+    "homepage": "https://github.com/laz-rs/laz-rs-python",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/lazrs/default.nix",
+    "version": "0.9.0",
+    "versions": {
+      "master": "0.9.0",
+      "stable": "0.8.1",
+      "unstable": "0.9.0"
+    }
+  },
+  "python315Packages.libpysal": {
+    "broken": false,
+    "description": "Library of spatial analysis functions",
+    "homepage": "https://pysal.org/libpysal/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/libpysal/default.nix",
+    "version": "4.15.1",
+    "versions": {
+      "master": "4.15.1",
+      "stable": "4.14.1",
+      "unstable": "4.15.1"
+    }
+  },
+  "python315Packages.mapclassify": {
+    "broken": false,
+    "description": "Classification Schemes for Choropleth Maps",
+    "homepage": "https://pysal.org/mapclassify/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/mapclassify/default.nix",
+    "version": "2.10.0-unstable-2026-07-20",
+    "versions": {
+      "master": "2.10.0-unstable-2026-07-20",
+      "stable": "2.10.0-unstable-2026-07-20",
+      "unstable": "2.10.0-unstable-2026-07-20"
+    }
+  },
+  "python315Packages.momepy": {
+    "broken": false,
+    "description": "Urban Morphology Measuring Toolkit",
+    "homepage": "https://github.com/pysal/momepy",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/momepy/default.nix",
+    "version": "0.11.0",
+    "versions": {
+      "master": "0.11.0",
+      "stable": "0.11.0",
+      "unstable": "0.11.0"
+    }
+  },
+  "python315Packages.morecantile": {
+    "broken": false,
+    "description": "Construct and use map tile grids in different projection",
+    "homepage": "https://developmentseed.org/morecantile",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/morecantile/default.nix",
+    "version": "7.1.0",
+    "versions": {
+      "master": "7.1.0",
+      "stable": "7.0.3",
+      "unstable": "7.1.0"
+    }
+  },
+  "python315Packages.nominatim": {
+    "broken": false,
+    "description": "Search engine for OpenStreetMap data (API module)",
+    "homepage": "https://nominatim.org/",
+    "license": "GPL-2.0-or-later",
+    "recipe": "pkgs/by-name/no/nominatim/nominatim-api.nix",
+    "version": "5.3.3",
+    "versions": {
+      "master": "5.3.3",
+      "stable": "",
+      "unstable": "5.3.3"
+    }
+  },
+  "python315Packages.nominatim-api": {
+    "broken": false,
+    "description": "Search engine for OpenStreetMap data (API module)",
+    "homepage": "https://nominatim.org/",
+    "license": "GPL-2.0-or-later",
+    "recipe": "pkgs/by-name/no/nominatim/nominatim-api.nix",
+    "version": "5.3.3",
+    "versions": {
+      "master": "5.3.3",
+      "stable": "5.3.2",
+      "unstable": "5.3.3"
+    }
+  },
+  "python315Packages.opensfm": {
+    "broken": false,
+    "description": "Open source Structure-from-Motion pipeline from Mapillary",
+    "homepage": "https://opensfm.org/",
+    "license": "BSD-2-Clause",
+    "recipe": "pkgs/development/python-modules/opensfm/default.nix",
+    "version": "0.5.1-unstable-2026-08-17",
+    "versions": {
+      "master": "0.5.1-unstable-2026-08-17",
+      "stable": "0.5.1-unstable-2026-05-04",
+      "unstable": "0.5.1-unstable-2026-08-17"
+    }
+  },
+  "python315Packages.osmnx": {
+    "broken": false,
+    "description": "Package to easily download, construct, project, visualize, and analyze complex street networks from OpenStreetMap with NetworkX",
+    "homepage": "https://github.com/gboeing/osmnx",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/osmnx/default.nix",
+    "version": "2.1.1",
+    "versions": {
+      "master": "2.1.1",
+      "stable": "2.1.1",
+      "unstable": "2.1.1"
+    }
+  },
+  "python315Packages.osmpythontools": {
+    "broken": false,
+    "description": "Library to access OpenStreetMap-related services",
+    "homepage": "https://github.com/mocnik-science/osm-python-tools",
+    "license": "GPL-3.0-only",
+    "recipe": "pkgs/development/python-modules/osmpythontools/default.nix",
+    "version": "0.3.6",
+    "versions": {
+      "master": "0.3.6",
+      "stable": "0.3.6",
+      "unstable": "0.3.6"
+    }
+  },
+  "python315Packages.owslib": {
+    "broken": false,
+    "description": "Client for Open Geospatial Consortium web service interface standards",
+    "homepage": "https://www.osgeo.org/projects/owslib/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/owslib/default.nix",
+    "version": "0.36.0",
+    "versions": {
+      "master": "0.36.0",
+      "stable": "0.35.0",
+      "unstable": "0.36.0"
+    }
+  },
+  "python315Packages.pentapy": {
+    "broken": false,
+    "description": "A Python toolbox for pentadiagonal linear systems",
+    "homepage": "https://github.com/GeoStat-Framework/pentapy",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/pentapy/default.nix",
+    "version": "1.4.1",
+    "versions": {
+      "master": "1.4.1",
+      "stable": "1.4.1",
+      "unstable": "1.4.1"
+    }
+  },
+  "python315Packages.pixelmatch": {
+    "broken": false,
+    "description": "A pixel-level image comparison library",
+    "homepage": "https://github.com/whtsky/pixelmatch-py",
+    "license": "ISC",
+    "recipe": "pkgs/development/python-modules/pixelmatch/default.nix",
+    "version": "0.4.0",
+    "versions": {
+      "master": "0.4.0",
+      "stable": "0.4.0",
+      "unstable": "0.4.0"
+    }
+  },
+  "python315Packages.py3dtiles": {
+    "broken": false,
+    "description": "Python module to manage 3DTiles format",
+    "homepage": "https://py3dtiles.org",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/py3dtiles/default.nix",
+    "version": "12.1.1",
+    "versions": {
+      "master": "12.1.1",
+      "stable": "12.1.1",
+      "unstable": "12.1.1"
+    }
+  },
+  "python315Packages.pygmt": {
+    "broken": false,
+    "description": "Python interface for the Generic Mapping Tools",
+    "homepage": "https://github.com/GenericMappingTools/pygmt",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/pygmt/default.nix",
+    "version": "0.19.0",
+    "versions": {
+      "master": "0.19.0",
+      "stable": "0.18.0",
+      "unstable": "0.19.0"
+    }
+  },
+  "python315Packages.pykrige": {
+    "broken": false,
+    "description": "Kriging Toolkit for Python",
+    "homepage": "https://github.com/GeoStat-Framework/PyKrige",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/pykrige/default.nix",
+    "version": "1.7.3",
+    "versions": {
+      "master": "1.7.3",
+      "stable": "1.7.3",
+      "unstable": "1.7.3"
+    }
+  },
+  "python315Packages.pyogrio": {
+    "broken": false,
+    "description": "Vectorized spatial vector file format I/O using GDAL/OGR",
+    "homepage": "https://pyogrio.readthedocs.io/",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/pyogrio/default.nix",
+    "version": "0.13.0",
+    "versions": {
+      "master": "0.13.0",
+      "stable": "0.12.1",
+      "unstable": "0.13.0"
+    }
+  },
+  "python315Packages.pyotb": {
+    "broken": false,
+    "description": "Python extension of Orfeo Toolbox",
+    "homepage": "https://github.com/orfeotoolbox/pyotb",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/pyotb/default.nix",
+    "version": "2.2.1",
+    "versions": {
+      "master": "2.2.1",
+      "stable": "2.1.0",
+      "unstable": "2.2.1"
+    }
+  },
+  "python315Packages.pyproj": {
+    "broken": false,
+    "description": "Python interface to PROJ library",
+    "homepage": "https://github.com/pyproj4/pyproj",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/pyproj/default.nix",
+    "version": "3.8.0",
+    "versions": {
+      "master": "3.8.0",
+      "stable": "3.7.2",
+      "unstable": "3.8.0"
+    }
+  },
+  "python315Packages.pysfcgal": {
+    "broken": false,
+    "description": "Python wrapper for SFCGAL",
+    "homepage": "https://gitlab.com/sfcgal/pysfcgal",
+    "license": "GPL-3.0-or-later",
+    "recipe": "pkgs/development/python-modules/pysfcgal/default.nix",
+    "version": "2.3.0",
+    "versions": {
+      "master": "2.3.0",
+      "stable": "2.2.0",
+      "unstable": "2.3.0"
+    }
+  },
+  "python315Packages.pystac": {
+    "broken": false,
+    "description": "Python library for working with any SpatioTemporal Asset Catalog (STAC)",
+    "homepage": "https://github.com/stac-utils/pystac",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/pystac/default.nix",
+    "version": "1.14.3",
+    "versions": {
+      "master": "1.14.3",
+      "stable": "1.14.3",
+      "unstable": "1.14.3"
+    }
+  },
+  "python315Packages.pystac-client": {
+    "broken": false,
+    "description": "Python client for working with STAC Catalogs and APIs",
+    "homepage": "https://github.com/stac-utils/pystac-client",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/pystac-client/default.nix",
+    "version": "0.9.0",
+    "versions": {
+      "master": "0.9.0",
+      "stable": "0.9.0",
+      "unstable": "0.9.0"
+    }
+  },
+  "python315Packages.python-mapnik": {
+    "broken": false,
+    "description": "Python bindings for Mapnik",
+    "homepage": "https://mapnik.org",
+    "license": "LGPL-2.1-or-later",
+    "recipe": "pkgs/development/python-modules/python-mapnik/default.nix",
+    "version": "4.1.3.unstable-2025-09-25",
+    "versions": {
+      "master": "4.1.3.unstable-2025-09-25",
+      "stable": "4.1.3.unstable-2025-09-25",
+      "unstable": "4.1.3.unstable-2025-09-25"
+    }
+  },
+  "python315Packages.rasterio": {
+    "broken": false,
+    "description": "Python package to read and write geospatial raster data",
+    "homepage": "https://rasterio.readthedocs.io/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/rasterio/default.nix",
+    "version": "1.5.1",
+    "versions": {
+      "master": "1.5.1",
+      "stable": "1.5.0",
+      "unstable": "1.5.1"
+    }
+  },
+  "python315Packages.rio-tiler": {
+    "broken": false,
+    "description": "User friendly Rasterio plugin to read raster datasets",
+    "homepage": "https://cogeotiff.github.io/rio-tiler/",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/rio-tiler/default.nix",
+    "version": "9.4.7",
+    "versions": {
+      "master": "9.4.7",
+      "stable": "9.0.6",
+      "unstable": "9.4.7"
+    }
+  },
+  "python315Packages.rioxarray": {
+    "broken": false,
+    "description": "Geospatial xarray extension powered by rasterio",
+    "homepage": "https://corteva.github.io/rioxarray/",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/rioxarray/default.nix",
+    "version": "0.23.0",
+    "versions": {
+      "master": "0.23.0",
+      "stable": "0.22.0",
+      "unstable": "0.23.0"
+    }
+  },
+  "python315Packages.rtree": {
+    "broken": false,
+    "description": "R-Tree spatial index for Python GIS",
+    "homepage": "https://github.com/Toblerity/rtree",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/rtree/default.nix",
+    "version": "1.4.1",
+    "versions": {
+      "master": "1.4.1",
+      "stable": "1.4.1",
+      "unstable": "1.4.1"
+    }
+  },
+  "python315Packages.shapely": {
+    "broken": false,
+    "description": "Manipulation and analysis of geometric objects",
+    "homepage": "https://github.com/shapely/shapely",
+    "license": "BSD-3-Clause",
+    "recipe": "pkgs/development/python-modules/shapely/default.nix",
+    "version": "2.2.0",
+    "versions": {
+      "master": "2.2.0",
+      "stable": "2.1.2",
+      "unstable": "2.2.0"
+    }
+  },
+  "python315Packages.stac-valid": {
+    "broken": false,
+    "description": "Validator for the SpatioTemporal Asset Catalog (STAC) specification",
+    "homepage": "https://github.com/StacLabs/stac-validator",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
+    "version": "4.9.1",
+    "versions": {
+      "master": "4.9.1",
+      "stable": "",
+      "unstable": "4.9.1"
+    }
+  },
+  "python315Packages.stac-validator": {
+    "broken": false,
+    "description": "Validator for the SpatioTemporal Asset Catalog (STAC) specification",
+    "homepage": "https://github.com/StacLabs/stac-validator",
+    "license": "Apache-2.0",
+    "recipe": "pkgs/development/python-modules/stac-valid/default.nix",
+    "version": "4.9.1",
+    "versions": {
+      "master": "4.9.1",
+      "stable": "4.1.0",
+      "unstable": "4.9.1"
+    }
+  },
+  "python315Packages.streamlit-folium": {
+    "broken": false,
+    "description": "Streamlit Component for rendering Folium maps",
+    "homepage": "https://github.com/randyzwitch/streamlit-folium",
+    "license": "MIT",
+    "recipe": "pkgs/development/python-modules/streamlit-folium/default.nix",
+    "version": "0.28.1",
+    "versions": {
+      "master": "0.28.1",
+      "stable": "0.27.2",
+      "unstable": "0.28.1"
+    }
+  },
+  "python315Packages.xyzservices": {
     "broken": false,
     "description": "Source of XYZ tiles providers",
     "homepage": "https://github.com/geopandas/xyzservices",
