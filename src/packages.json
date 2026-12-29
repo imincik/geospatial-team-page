@@ -1379,7 +1379,7 @@
   },
   "python314Packages.pixelmatch": {
     "broken": false,
-    "description": "A pixel-level image comparison library",
+    "description": "Pixel-level image comparison library",
     "homepage": "https://github.com/whtsky/pixelmatch-py",
     "license": "ISC",
     "recipe": "pkgs/development/python-modules/pixelmatch/default.nix",
@@ -2055,7 +2055,7 @@
   },
   "python315Packages.pixelmatch": {
     "broken": false,
-    "description": "A pixel-level image comparison library",
+    "description": "Pixel-level image comparison library",
     "homepage": "https://github.com/whtsky/pixelmatch-py",
     "license": "ISC",
     "recipe": "pkgs/development/python-modules/pixelmatch/default.nix",
